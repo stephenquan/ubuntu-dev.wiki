@@ -9,6 +9,20 @@ Release:        14.04
 Codename:       trusty
 squan@red-app-bld-d01:~$ wget -q -O - https://pkg.jenkins.io/debian/jenkins-ci.org.key | sudo apt-key add -
 OK
+```
+
+```
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java6-installer
+sudo apt-get install oracle-java7-installer
+sudo apt-get install oracle-java8-installer
+```
+
+Reference: https://www.atlantic.net/cloud-hosting/how-to-install-java-ubuntu-14-04/
+
+```
 squan@red-app-bld-d01:~$ sudo sh -c 'echo deb http://pkg.jenkins.io/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
 squan@red-app-bld-d01:~$ sudo apt-get update
 Ign http://pkg.jenkins.io binary/ InRelease
