@@ -4,3 +4,6 @@ Welcome to the ubuntu-dev wiki!
 # cannot find -lGL
 sudo apt-get install libglu1-mesa-dev
 ```
+
+sudo apt-get install nodejs
+sudo apt-get install npm
