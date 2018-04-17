@@ -5,5 +5,8 @@ Welcome to the ubuntu-dev wiki!
 sudo apt-get install libglu1-mesa-dev
 ```
 
+```bash
+# install NodeJS
 sudo apt-get install nodejs
 sudo apt-get install npm
+```
