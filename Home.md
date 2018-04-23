@@ -10,3 +10,12 @@ sudo apt-get install libglu1-mesa-dev
 sudo apt-get install nodejs
 sudo apt-get install npm
 ```
+
+```bash
+# Install Apache
+# Reference: https://www.digitalocean.com/community/tutorials/how-to-set-up-mod_rewrite-for-apache-on-ubuntu-14-04
+sudo apt-get install apache2
+sudo a2enmod rewrite
+sudo a2enmod proxy
+sudo service apache2 restart
+```
