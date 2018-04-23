@@ -20,3 +20,10 @@ sudo a2enmod proxy
 sudo a2enmod proxy_http
 sudo service apache2 restart
 ```
+
+```bash
+cat >> /var/www/html/.htaccess <EOF
+RewriteEngine on
+RewriteRule ^jenkins(|/.*)$ http://localhost:8080/jenkins$1 [P]
+EOF
+```
