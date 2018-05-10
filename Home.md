@@ -19,6 +19,7 @@ sudo a2enmod rewrite
 sudo a2enmod proxy
 sudo a2enmod proxy_http
 sudo a2enmod userdir
+sudo vim /etc/apache2/mods-enabled/userdir.conf # See below
 sudo service apache2 restart
 ```
 
@@ -27,4 +28,36 @@ cat >> /var/www/html/.htaccess <EOF
 RewriteEngine on
 RewriteRule ^jenkins(|/.*)$ http://localhost:8080/jenkins$1 [P]
 EOF
+```
+
+```
+sudo vi /etc/apache2/mods-enabled/userdir.conf
+
+<IfModule mod_userdir.c>
+        UserDir public_html
+        UserDir disabled root
+
+        <Directory /home/*/public_html>
+                AllowOverride All
+                Options MultiViews Indexes SymLinksIfOwnerMatch
+                <Limit GET POST OPTIONS>
+                        # Apache <= 2.2:
+                        # Order allow,deny
+                        # Allow from all
+
+                        # Apache >= 2.4:
+                        Require all granted
+                </Limit>
+                <LimitExcept GET POST OPTIONS>
+                        # Apache <= 2.2:
+                        # Order deny,allow
+                        # Deny from all
+
+                        # Apache >= 2.4:
+                        Require all denied
+                </LimitExcept>
+        </Directory>
+
+</IfModule>
+
 ```
