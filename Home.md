@@ -18,6 +18,7 @@ sudo apt-get install apache2
 sudo a2enmod rewrite
 sudo a2enmod proxy
 sudo a2enmod proxy_http
+sudo a2enmod userdir
 sudo service apache2 restart
 ```
 
