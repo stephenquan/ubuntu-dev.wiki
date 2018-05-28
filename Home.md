@@ -103,3 +103,30 @@ to:
   background-size: cover;
   background-position: center; }
     
+Changing timezone:
+
+```bash
+$ sudo timedatectl
+      Local time: Mon 2018-05-28 14:17:42 PDT
+  Universal time: Mon 2018-05-28 21:17:42 UTC
+        RTC time: Mon 2018-05-28 21:18:33
+        Timezone: America/Los_Angeles (PDT, -0700)
+     NTP enabled: yes
+NTP synchronized: no
+ RTC in local TZ: no
+      DST active: yes
+ Last DST change: DST began at
+                  Sun 2018-03-11 01:59:59 PST
+                  Sun 2018-03-11 03:00:00 PDT
+ Next DST change: DST ends (the clock jumps one hour backwards) at
+                  Sun 2018-11-04 01:59:59 PDT
+                  Sun 2018-11-04 01:00:00 PST
+$ sudo timedatectl list-timezones | grep Melbourne
+Australia/Melbourne
+$ date
+Mon May 28 14:18:11 PDT 2018
+$ sudo timedatectl set-timezone Australia/Melbourne
+$ date
+Tue May 29 07:18:26 AEST 2018
+$
+```
