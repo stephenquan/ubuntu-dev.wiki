@@ -83,3 +83,23 @@ sudo vi /etc/apache2/mods-enabled/userdir.conf
 </IfModule>
 
 ```
+
+# Changing login screen
+
+sudo cp Background_Login.jpg /usr/share/backgrounds
+sudo vi /etc/alternatives/gdm3.css
+
+Change from:
+
+#lockDialogGroup {
+  background: #2c001e url(resource:///org/gnome/shell/theme/noise-texture.png);
+  background-repeat: repeat; }
+
+to:
+
+#lockDialogGroup {
+  background: #2c001e url(file:///usr/share/backgrounds/Aardvark_Wallpaper_Grey_4096x2304.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; }
+    
