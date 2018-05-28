@@ -104,6 +104,13 @@ to:
   background-position: center; }
     
 Changing timezone:
+Reference: https://askubuntu.com/questions/3375/how-to-change-time-zone-settings-from-the-command-line
+
+```bash
+$ sudo dpkg-reconfigure tzdata
+```
+
+OR
 
 ```bash
 $ sudo timedatectl
