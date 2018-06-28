@@ -137,3 +137,8 @@ $ date
 Tue May 29 07:18:26 AEST 2018
 $
 ```
+
+```
+sudp apt-get update
+sudo apt-get install openssl1.0-dev
+```
