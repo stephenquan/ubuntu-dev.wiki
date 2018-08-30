@@ -142,3 +142,12 @@ $
 sudp apt-get update
 sudo apt-get install openssl1.0-dev
 ```
+
+
+## SQUID
+
+sudo apt-get install squid
+
+sudo vi /etc/squid/squid.conf
+- review http_port
+
