@@ -151,7 +151,9 @@ sudo apt-get install squid
 sudo vi /etc/squid/squid.conf
 - review http_port
 
-# https://blogs.msdn.microsoft.com/virtual_pc_guy/2014/09/19/changing-ubuntu-screen-resolution-in-a-hyper-v-vm/
+# Changing Hyper-V resolution
+
+- Reference: https://blogs.msdn.microsoft.com/virtual_pc_guy/2014/09/19/changing-ubuntu-screen-resolution-in-a-hyper-v-vm/
 
  1. Open Terminal
  2. Type: sudo vi /etc/default/grub
