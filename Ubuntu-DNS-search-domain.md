@@ -1,4 +1,4 @@
-The following example shows how to set `contoso.com` as a your Ubuntu DNS Domain.
+The following example shows how to set [contoso.com](https://en.wikipedia.org/wiki/Contoso) as a your Ubuntu DNS Domain.
 
 ```bash
 sudo vim /etc/systemd/resolved.conf
