@@ -8,7 +8,7 @@ sudo vim /etc/systemd/resolved.conf
 [Resolve]
 #DNS=
 #FallbackDNS=
--#Domains
+-#Domains=
 +Domains=contoso.com
 #LLMNR=no
 #MulticastDNS=no
