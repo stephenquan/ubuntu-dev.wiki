@@ -16,6 +16,6 @@ GRUB_CMDLINE_LINUX=""
 
  4. Write the changes and quit vi.
  5. Run: `sudo update-grub`
- 6. Reboot the virtual machine
+ 6. Reboot the virtual machine: `sudo reboot`
 
 - Reference: https://blogs.msdn.microsoft.com/virtual_pc_guy/2014/09/19/changing-ubuntu-screen-resolution-in-a-hyper-v-vm/
