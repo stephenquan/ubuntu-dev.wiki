@@ -146,10 +146,13 @@ sudo apt-get install openssl1.0-dev
 
 ## SQUID
 
+```bash
+sudo apt-get update
 sudo apt-get install squid
-
 sudo vi /etc/squid/squid.conf
-- review http_port
+# review http_port 3128
+sudo service restart
+```
 
 # System Administration
 
